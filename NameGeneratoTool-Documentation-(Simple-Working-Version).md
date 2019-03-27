@@ -96,7 +96,7 @@
 
 1. _User Interface GIF_
 
-- ![GIF](https://media.giphy.com/media/BMtCgQQgGkPorIbBCd/giphy.gif)
+- ![GIF](https://media.giphy.com/media/3d72EdulkgexwyHgtr/giphy.gif)
 
 1. _Object Information_
  	- Class
