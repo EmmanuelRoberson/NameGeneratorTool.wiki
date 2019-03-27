@@ -94,6 +94,11 @@
 | - rand : Random
 | + Suffixes : string[]
 
+| NameContainer
+|:------------
+| + name: string
+| + nameLength: int
+
 1. _User Interface GIF_
 
 - ![GIF](https://media.giphy.com/media/3d72EdulkgexwyHgtr/giphy.gif)
@@ -342,6 +347,21 @@
                 	- Pre-Condition: N/A
                 	- Post-Condition: A suffix is added to the string
                 	- Visibility: Public
+
+- Class
+    	-  **Name**: NameContainer
+        	-  Description: Holds the name and the length of a name
+        	- Base Class: 
+        	- **Attributes**:
+            	- Name: name
+                	- Description: Holds the data for a name
+                	- Type: string
+                	- Range of Acceptable Values: Any string value
+
+            	- Name: nameLength
+                	- Description: Holds the length of the name
+                	- Type: string[]
+                	- Range of Acceptable Values: Any integer value
 
 
 ## III Implementation Documentation
@@ -824,4 +844,17 @@ namespace IntroToCSharp
         };
     }
 }
+```
+
+**NameContainer.cs**
+```c#
+namespace NameGeneratorProject
+{
+    public class NameContainer
+    {
+        public string name;
+        public int nameLength;
+    }
+}
+
 ```
